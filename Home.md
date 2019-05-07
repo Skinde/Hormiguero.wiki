@@ -11,6 +11,6 @@ propias funciones.
 
 [Funciones Personales](https://github.com/Skinde/Hormiguero/wiki/Funciones-Personales)
 
-[¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F--Archivos-.py)
+[¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)
 
 
