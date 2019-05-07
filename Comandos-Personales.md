@@ -7,7 +7,11 @@ Ejemplo:
 
 `Icono = cargar("icono.png")`
 
+¿Como funciona?
 
+`def cargar(imagen):`
+
+`	return pygame.image.load(archivo+"\Sprites\\"+imagen)`
 
 **Dibujar**
 
