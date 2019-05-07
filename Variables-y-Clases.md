@@ -16,8 +16,6 @@
 
 **Clases**
 
-clases Importantes:
-
 * **Pantalla**
 
     La Pantalla es literalmente la pantalla, aqui se dibuja, cambia de titulo, iconos, etc es decir todo lo que pasa por 
