@@ -15,6 +15,8 @@ Ejemplo:
 
 `Icono = cargar("icono.png")`
 
+
+
 **Dibujar**
 
 La funcion dibujar toma como argumentos la posicion en la memoria de la imagen cargada, la posicion
