@@ -9,7 +9,7 @@ Aquí debes declarar tus variables antes de usarlas
 
 Aquí se declaran clases con subcomandos y propiedades
 
-Subclases Importantes:
+clases Importantes:
 
 * **Pantalla**
 
