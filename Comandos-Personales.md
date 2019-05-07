@@ -9,9 +9,11 @@ Ejemplo:
 
 ¿Como funciona?
 
- `def cargar(imagen):`
+    def cargar(imagen):
 
-    `return pygame.image.load(archivo+"\Sprites\\"+imagen)`
+        return pygame.image.load(archivo+"\Sprites\\"+imagen) 
+
+Encadena la posicion del [archivo](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) con el nombre de la imagen 
 
 **Dibujar**
 
@@ -28,7 +30,7 @@ La funcion dibujar rectangulo tomo como argumentos: color con valores RGB por ej
 
 Ejemplo:
 
-`negro = (0,0,0)`
+    negro = (0,0,0)
 
-`dibujar_rectangulo(negro,0,0,100,200)`
+        dibujar_rectangulo(negro,0,0,100,200)
 
