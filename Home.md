@@ -1,4 +1,4 @@
-Welcome to the Hormiguero wiki!
+Bienvenid@ a la Wiki de Hormiguero!
 
 Documentación para el programador:
 
