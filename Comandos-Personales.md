@@ -18,3 +18,13 @@ Ejemplo:
 
 `dibujar(Icono,250,125)`
 
+**Dibujar Rectangulo**
+
+La funcion dibujar rectangulo tomo como argumentos: color con valores RGB por ejemplo: `negro = (0,0,0)`, posicion en el axis X, posicion en el axis Y, largo y ancho
+
+Ejemplo:
+
+`negro = (0,0,0)`
+
+`dibujar_rectangulo(negro,0,0,100,200)`
+
