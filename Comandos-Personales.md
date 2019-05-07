@@ -9,7 +9,7 @@ Ejemplo:
 
 ¿Como funciona?
 
-`def cargar(imagen):`
+ `def cargar(imagen):`
 
     `return pygame.image.load(archivo+"\Sprites\\"+imagen)`
 
