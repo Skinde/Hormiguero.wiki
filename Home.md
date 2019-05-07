@@ -9,4 +9,6 @@ propias funciones.
 
 [Comandos Personales](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
 
+[¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)
+
 
