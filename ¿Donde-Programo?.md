@@ -38,7 +38,7 @@ La funcion juego contiene todo lo que se actualiza cada frame cosas como: vida, 
 
 **Renderizacion**
 
-en la funcion renderización debes incluir todo lo que va a cambiar algo en la pantalla es decir cada vez que utilizas la funcion [dibujar()](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales), [Dibujar Rectangulo](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
+en la funcion renderización debes incluir todo lo que va a cambiar algo en la pantalla es decir cada vez que utilizas la funcion [dibujar()](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales) ó [dibujar_rectangulo()](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
 
 **Ordenes de entrada**
 
