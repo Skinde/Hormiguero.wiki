@@ -7,8 +7,10 @@ propias funciones.
 
 **Para el Programador**
 
-[Comandos Personales](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
+[Variables y Clases](https://github.com/Skinde/Hormiguero/wiki/Variables-y-Clases)
 
-[¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)
+[Funciones Personales](https://github.com/Skinde/Hormiguero/wiki/Funciones-Personales)
+
+[¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F--Archivos-.py)
 
 
