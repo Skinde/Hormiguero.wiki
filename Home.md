@@ -1,7 +1,12 @@
 Bienvenido a la Wiki de Hormiguero!
 
-Documentación para el programador:
-
 El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y crea sus
-propias funciones
+propias funciones.
+
+**Para El Usuario**
+
+**Para el Programador**
+
+[Comandos Personales](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
+
 
