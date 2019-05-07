@@ -5,6 +5,22 @@ entender sus funciones!.
 
 Aquí debes declarar tus variables antes de usarlas
 
+Variables importantes:
+
+* `ratio = 800, 500` el aspecto en pixeles largo x ancho (pixles x, y)
+
+* `fase_dejuego = 0` determina la fase del juego 
+
+0 = Loading Screen
+
+1 = Title Screen
+
+2 = Game Screen 
+
+* `archivo` determina la carpeta en la que se ubica el main.py (codigo)
+
+* `Mapa = [800] [450]` array 2d que determina el tamaño del area usable del mapa
+
 **Clases**
 
 Aquí se declaran clases con subcomandos y propiedades
