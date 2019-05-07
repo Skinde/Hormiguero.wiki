@@ -7,7 +7,7 @@ Aquí debes declarar tus variables antes de usarlas
 
 Variables importantes:
 
-* `ratio = 800, 500` el aspecto en pixeles largo x ancho de la ventana (pixles x, y)
+* `ratio = 800, 500` el aspecto en pixeles largo x ancho de la ventana (pixeles x, y)
 
 * `fase_dejuego = 0` determina la fase del juego 
 
