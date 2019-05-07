@@ -24,5 +24,9 @@ La funcion juego contiene todo lo que se actualiza cada frame cosas como: vida, 
 
 en la funcion renderización debes incluir todo lo que va a cambiar algo en la pantalla es decir cada vez que utilizas la funcion [dibujar()](https://github.com/Skinde/Hormiguero/wiki/Comandos-Personales)
 
+**Ordenes de entrada**
+
+Aquí debes ejecutar tus comandos previo al inicio del juego es decir aquí debes de cargar archivos, imagenes, etc...
+
 
  
