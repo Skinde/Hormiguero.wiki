@@ -16,8 +16,6 @@
 
 **Clases**
 
-Aquí se declaran clases con subcomandos y propiedades
-
 clases Importantes:
 
 * **Pantalla**
