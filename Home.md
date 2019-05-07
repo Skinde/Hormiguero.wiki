@@ -9,7 +9,7 @@ propias funciones
 **Cargar**
 
 La funcion cargar toma como argumento un string la cual es el nombre de la imagen
-dentro de la carpeta sprites y la carga en la memoria y retorna su posicion en la memoria
+dentro de la carpeta sprites, la carga en la memoria y retorna su posicion en la memoria
 Ejemplo: 
 
 `Icono = cargar("icono.png")`
