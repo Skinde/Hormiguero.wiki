@@ -11,7 +11,7 @@ Ejemplo:
 
 `def cargar(imagen):`
 
-`	return pygame.image.load(archivo+"\Sprites\\"+imagen)`
+    `return pygame.image.load(archivo+"\Sprites\\"+imagen)`
 
 **Dibujar**
 
