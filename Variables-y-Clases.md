@@ -12,7 +12,7 @@
 
 * `archivo` determina la carpeta en la que se ubica el main.py (codigo)
 
-* `Mapa = [800] [450]` array 2d que determina el tamaño del area usable del mapa
+* `Mapa = [800] [450]` array 2d que determina el tamaño del area usable del mapa y que se encuentra en cada pixel
 
 **Clases**
 
