@@ -20,6 +20,14 @@ Encadena la posicion del [archivo](https://github.com/Skinde/Hormiguero/wiki/%C2
 La funcion dibujar toma como argumentos la posicion en la memoria de la imagen cargada, la posicion
 en el axis X y la posicion en el axis Y (siendo esta ascendiente para abajo) y dibuja esta imagen en la pantalla
 
+¿Como funciona?
+
+    def dibujar(imagen,x,y):
+
+        pantalla.blit(imagen,(x,y))
+
+le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) dibujar la imagen ya cargada en la posicion (x,y) dada
+
 Ejemplo:
 
 `dibujar(Icono,250,125)`
@@ -28,9 +36,18 @@ Ejemplo:
 
 La funcion dibujar rectangulo tomo como argumentos: color con valores RGB por ejemplo: `negro = (0,0,0)`, posicion en el axis X, posicion en el axis Y, largo y ancho
 
+¿Como Funciona?
+
+    def dibujar_rectangulo(color,x,y,largo,ancho):
+
+        pygame.draw.rect(pantalla, color, (x,y,largo,ancho))
+
+Le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) poner un rectangulo del color dado en la posicion (x,y) siendo esta la esquina izquierda superior del rectangulo con el tamaño de largo y ancho dado
+
 Ejemplo:
 
     negro = (0,0,0)
 
         dibujar_rectangulo(negro,0,0,100,200)
+
 
