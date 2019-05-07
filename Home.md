@@ -5,9 +5,12 @@ Documentación para el programador:
 El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y crea sus
 propias funciones
 
-1. **Cargar**
+
+**Cargar**
 
 La funcion cargar toma como argumento un string la cual es el nombre de la imagen
 dentro de la carpeta sprites y la carga en la memoria
-Ejemplo: `cargar("icono.png")`
+Ejemplo: 
+
+`cargar("icono.png")`
 
