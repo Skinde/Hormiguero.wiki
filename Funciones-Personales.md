@@ -15,7 +15,7 @@ Ejemplo:
 
         return pygame.image.load(archivo+"\Sprites\\"+imagen) 
 
-Encadena la posicion del [archivo](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) con el nombre de la imagen 
+Encadena la posicion del [archivo](https://github.com/Skinde/Hormiguero/wiki/Variables-y-Clases) con el nombre de la imagen 
 
 **Dibujar**
 
@@ -32,7 +32,7 @@ Ejemplo:
 
         pantalla.blit(imagen,(x,y))
 
-le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) dibujar la imagen ya cargada en la posicion (x,y) dada
+le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/Variables-y-Clases) dibujar la imagen ya cargada en la posicion (x,y) dada
 
 
 
@@ -52,6 +52,6 @@ Ejemplo:
 
         pygame.draw.rect(pantalla, color, (x,y,largo,ancho))
 
-Le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F) poner un rectangulo del color dado en la posicion (x,y) siendo esta la esquina izquierda superior del rectangulo con el tamaño de largo y ancho dado
+Le encarga a la clase [pantalla](https://github.com/Skinde/Hormiguero/wiki/Variables-y-Clases) poner un rectangulo del color dado en la posicion (x,y) siendo esta la esquina izquierda superior del rectangulo con el tamaño de largo y ancho dado
 
 
