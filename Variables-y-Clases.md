@@ -1,9 +1,4 @@
-Existe una multitud de espacios con diferentes propositos dentro del codigo ¡es importante
-entender sus funciones!.
-
 **Variables**
-
-Aquí debes declarar tus variables antes de usarlas
 
 Variables importantes:
 
