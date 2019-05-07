@@ -18,7 +18,7 @@ Ejemplo:
 **Dibujar**
 
 La funcion dibujar toma como argumentos la posicion en la memoria de la imagen cargada, la posicion
-en x y la posicion de y (siendo esta ascendiente para abajo) y dibuja esta imagen en la pantalla
+en el axis X y la posicion en el axis Y (siendo esta ascendiente para abajo) y dibuja esta imagen en la pantalla
 
 Ejemplo:
 
