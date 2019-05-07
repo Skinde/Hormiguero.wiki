@@ -6,7 +6,7 @@ El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y crea s
 propias funciones
 
 
-**Cargar**
+large[**Cargar**]
 
 La funcion cargar toma como argumento un string la cual es el nombre de la imagen
 dentro de la carpeta sprites, la carga en la memoria y retorna su posicion en la memoria
