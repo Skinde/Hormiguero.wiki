@@ -9,8 +9,16 @@ propias funciones
 **Cargar**
 
 La funcion cargar toma como argumento un string la cual es el nombre de la imagen
-dentro de la carpeta sprites y la carga en la memoria
+dentro de la carpeta sprites y la carga en la memoria y retorna su posicion en la memoria
 Ejemplo: 
 
-`cargar("icono.png")`
+`Icono = cargar("icono.png")`
+
+**Dibujar**
+
+La funcion dibujar toma como argumentos la posicion en la memoria de la imagen cargada, la posicion
+en x y la posicion de y (siendo esta ascendiente para abajo) y dibuja esta imagen en la pantalla
+Ejemplo:
+
+`dibujar(Icono,250,125)`
 
