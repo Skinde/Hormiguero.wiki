@@ -12,4 +12,6 @@ El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y unas f
 
 [¿Donde Programo?](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)
 
+[Hormiga Reina](https://github.com/Skinde/Hormiguero/wiki/Hormiga-Reina)
+
 
