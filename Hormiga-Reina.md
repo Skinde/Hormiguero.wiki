@@ -1,0 +1,26 @@
+El Primer objeto implementado, se mueve de forma aleatoria por ahora.
+
+**[Juego](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)**
+
+En juego se encuentra la generación de movimiento "aleatorio". utiliza un algoritmo usando como inicio (tambien llamado semilla ingles por seed) el tiempo genera 2 numeros entre 0 y 2
+
+movex
+
+* 0: Se mueve a la izquierda
+
+* 1: No se mueve
+
+* 2: Se mueve a la derecha
+
+movey
+
+* 0: Se mueve a arriba (condicion de que no este flotando en el aire)
+
+* 1: No se mueve
+
+* 2: Se mueve a abajo
+
+**[Renderización](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)**
+
+para determinar su posicion utiliza las variables `hormigax` y `hormigay` (previamente dado en el archivo [Juego](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)) y muestra una imagen `hormiga_reina` previamente cargada en el archivo [Inicio](https://github.com/Skinde/Hormiguero/wiki/%C2%BFDonde-Programo%3F)
+
