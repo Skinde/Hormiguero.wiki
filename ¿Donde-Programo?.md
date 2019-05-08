@@ -1,4 +1,4 @@
-Para facilitar la edicion de codigo simultanea y la estructura del proyecto se a partido en 4 archivos el codigo
+Para facilitar la edicion de codigo simultanea y la estructura del proyecto. se a partido en 4 archivos de codigo
 
 **Main**
 
