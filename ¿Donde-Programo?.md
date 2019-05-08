@@ -1,3 +1,9 @@
+Para facilitar la edicion de codigo simultanea y la estructura del proyecto se a partido en 4 archivos el codigo
+
+**Main**
+
+Solo se recomienda programar en main para implementar variables globales previa a la ejecución del codigo
+
 **Juego**
 
 Uno programa dentro del Archivo "Juego.py" y su respectiva funcion juego() cuando quiere cambiar variables del juego por ejemplo: Vida, Recursos, Salud, Etc...
