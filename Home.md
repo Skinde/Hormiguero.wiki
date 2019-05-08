@@ -1,7 +1,6 @@
 Bienvenido a la Wiki de Hormiguero!
 
-El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y crea sus
-propias funciones.
+El proyecto utiliza la libreria [Pygames](https://www.pygame.org/docs/) y unas funciones personales
 
 **Para El Usuario**
 
