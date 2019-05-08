@@ -2,7 +2,7 @@ Para facilitar la edicion de codigo simultanea y la estructura del proyecto. se 
 
 **Main**
 
-Solo se recomienda programar en main para implementar variables globales previa a la ejecución del codigo ó [funciones personales](https://github.com/Skinde/Hormiguero/wiki/Funciones-Personales)s que se utilizaran atraves del codigo
+Solo se recomienda programar en main para implementar variables globales previa a la ejecución del codigo ó [funciones personales](https://github.com/Skinde/Hormiguero/wiki/Funciones-Personales) que se utilizaran atraves del codigo
 
 **Juego**
 
